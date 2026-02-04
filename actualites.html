@@ -1,0 +1,166 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualités - EduNexus Campus Niger</title>
+    <meta name="description" content="Les dernières actualités d'EduNexus Campus Niger : événements, recherches, partenariats et vie étudiante.">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd',
+                            400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8',
+                            800: '#1e40af', 900: '#1e3a8a',
+                        },
+                        secondary: {
+                            50: '#fdf4ff', 100: '#fae8ff', 200: '#f5d0fe', 300: '#f0abfc',
+                            400: '#e879f9', 500: '#d946ef', 600: '#c026d3', 700: '#a21caf',
+                            800: '#86198f', 900: '#701a75',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Playfair Display', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300">
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/news-card.js"></script>
+
+    <custom-navbar></custom-navbar>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative pt-32 pb-20 bg-gradient-to-br from-primary-900 via-primary-800 to-secondary-900 dark:from-slate-900 dark:via-slate-800 dark:to-primary-900">
+            <div class="absolute inset-0 overflow-hidden">
+                <div class="absolute top-20 left-10 w-72 h-72 bg-secondary-500/20 rounded-full blur-3xl"></div>
+                <div class="absolute bottom-20 right-10 w-96 h-96 bg-primary-400/20 rounded-full blur-3xl"></div>
+            </div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white/90 text-sm font-medium mb-6">
+                    <i data-feather="radio" class="w-4 h-4"></i>
+                    <span>Restez informés</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
+                    Nos <span class="text-secondary-300">actualités</span>
+                </h1>
+                <p class="max-w-2xl mx-auto text-lg text-white/80">
+                    Découvrez les dernières nouvelles de notre université : 
+                    événements, recherches, partenariats et succès de notre communauté.
+                </p>
+            </div>
+        </section>
+
+        <!-- Featured News -->
+        <section class="py-24 bg-white dark:bg-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="relative rounded-2xl overflow-hidden group cursor-pointer">
+                        <img src="https://static.photos/event/800x600/1401" alt="Actualité à la une" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-8">
+                            <span class="px-3 py-1 bg-secondary-500 text-white text-xs font-semibold rounded-full mb-4 inline-block">À la une</span>
+                            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">EduNexus signe un partenariat stratégique avec l'Université de Paris-Saclay</h2>
+                            <p class="text-white/80 mb-4">Un accord de coopération scientifique et académique qui renforce nos liens avec l'excellence européenne.</p>
+                            <div class="flex items-center gap-4 text-white/60 text-sm">
+                                <span class="flex items-center gap-1"><i data-feather="calendar" class="w-4 h-4"></i> 15 janvier 2024</span>
+                                <span class="flex items-center gap-1"><i data-feather="clock" class="w-4 h-4"></i> 5 min de lecture</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex gap-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-700/50 hover:bg-primary-50 dark:hover:bg-primary-900/20 transition-colors cursor-pointer group">
+                            <img src="https://static.photos/technology/200x200/1402" alt="News" class="w-24 h-24 rounded-lg object-cover flex-shrink-0">
+                            <div>
+                                <span class="text-xs text-primary-600 dark:text-primary-400 font-semibold">Recherche</span>
+                                <h4 class="font-semibold text-slate-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">Nouveau laboratoire d'intelligence artificielle inauguré</h4>
+                                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">12 janvier 2024</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-700/50 hover:bg-primary-50 dark:hover:bg-primary-900/20 transition-colors cursor-pointer group">
+                            <img src="https://static.photos/people/200x200/1403" alt="News" class="w-24 h-24 rounded-lg object-cover flex-shrink-0">
+                            <div>
+                                <span class="text-xs text-secondary-600 dark:text-secondary-400 font-semibold">Étudiants</span>
+                                <h4 class="font-semibold text-slate-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">Nos étudiants remportent le prix innovation CEDEAO</h4>
+                                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">8 janvier 2024</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 p-4 rounded-xl bg-slate-50 dark:bg-slate-700/50 hover:bg-primary-50 dark:hover:bg-primary-900/20 transition-colors cursor-pointer group">
+                            <img src="https://static.photos/campus/200x200/1404" alt="News" class="w-24 h-24 rounded-lg object-cover flex-shrink-0">
+                            <div>
+                                <span class="text-xs text-primary-600 dark:text-primary-400 font-semibold">Campus</span>
+                                <h4 class="font-semibold text-slate-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">Extension du campus Ouest : nouveaux bâtiments inaugurés</h4>
+                                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">5 janvier 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter & News Grid -->
+        <section class="py-24 bg-slate-50 dark:bg-slate-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Filters -->
+                <div class="flex flex-wrap justify-center gap-2 mb-12">
+                    <button class="news-filter active px-6 py-3 rounded-full font-medium transition-all bg-primary-600 text-white shadow-lg" data-filter="all">Tout</button>
+                    <button class="news-filter px-6 py-3 rounded-full font-medium transition-all bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-primary-50 dark:hover:bg-slate-700" data-filter="recherche">Recherche</button>
+                    <button class="news-filter px-6 py-3 rounded-full font-medium transition-all bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-primary-50 dark:hover:bg-slate-700" data-filter="evenements">Événements</button>
+                    <button class="news-filter px-6 py-3 rounded-full font-medium transition-all bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-primary-50 dark:hover:bg-slate-700" data-filter="etudiants">Étudiants</button>
+                    <button class="news-filter px-6 py-3 rounded-full font-medium transition-all bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-primary-50 dark:hover:bg-slate-700" data-filter="partenariats">Partenariats</button>
+                </div>
+
+                <!-- News Grid -->
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="news-grid">
+                    <custom-news-card 
+                        title="Forum de l'emploi 2024 : plus de 50 entreprises présentes"
+                        date="20 décembre 2023"
+                        category="Événements"
+                        image="https://static.photos/office/640x360/1501"
+                        excerpt="Le plus grand forum de recrutement du Niger a réuni étudiants et entreprises pour deux jours d'échanges et d'opportunités.">
+                    </custom-news-card>
+                    <custom-news-card 
+                        title="Publication majeure sur le changement climatique au Sahel"
+                        date="18 décembre 2023"
+                        category="Recherche"
+                        image="https://static.photos/nature/640x360/1502"
+                        excerpt="Une équipe de chercheurs d'EduNexus publie une étude référence sur l'adaptation agricole au changement climatique.">
+                    </custom-news-card>
+                    <custom-news-card 
+                        title="Bourses d'excellence : 100 nouveaux lauréats"
+                        date="15 décembre 2023"
+                        category="Étudiants"
+                        image="https://static.photos/people/640x360/1503"
+                        excerpt="Le programme de bourses d'excellence EduNexus soutient 100 nouveaux étudiants méritants pour l'année 2024.">
+                    </custom-news-card>
+                    <custom-news-card 
+                        title="Partenariat avec TotalEnergies pour la formation"
+                        date="10 décembre 2023"
+                        category="Partenariats"
+                        image="https://static.photos/industry/640x360/1504"
+                        excerpt="Un accord de partenariat pour former les futurs cadres du secteur énergétique au Niger et en Afrique de l'Ouest.">
+                    </custom-news-card>
+                    <custom-news-card 
+                        title="Journée portes ouvertes : record d'inscriptions"
+                        date="5 décembre 2023"
+                        category="Événements"
+                        image="https://static.photos/campus/640x360/1505"
+                        excerpt="Plus de 3 000 visiteurs
+___METADATA_START___
+{"repoId":"buspvi/edunexus-campus","isNew":false,"userName":"buspvi"}
+___METADATA_END___

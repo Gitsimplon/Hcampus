@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduNexus Campus Niger - Établissement d'Enseignement Supérieur</title>
+    <meta name="description" content="EduNexus Campus Niger - Excellence académique, innovation et avenir au Niger. Découvrez nos formations, nos campus à Niamey et rejoignez notre communauté d'excellence.">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        },
+                        secondary: {
+                            50: '#fdf4ff',
+                            100: '#fae8ff',
+                            200: '#f5d0fe',
+                            300: '#f0abfc',
+                            400: '#e879f9',
+                            500: '#d946ef',
+                            600: '#c026d3',
+                            700: '#a21caf',
+                            800: '#86198f',
+                            900: '#701a75',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Playfair Display', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300">
+    
+    <!-- Custom Components -->
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/news-card.js"></script>
+    <script src="components/program-card.js"></script>
+    <script src="components/testimonial-card.js"></script>
+    <script src="components/carousel.js"></script>
+
+    <!-- Navigation -->
+    <custom-navbar></custom-navbar>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+            <!-- Carousel Container -->
+            <div class="absolute inset-0 z-0">
+                <div id="hero-carousel" class="relative w-full h-full">
+                    <!-- Slide 1 -->
+                    <div class="carousel-slide active absolute inset-0 transition-opacity duration-1000">
+                        <img src="https://static.photos/campus/1920x1080/42" alt="Campus universitaire" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary-900/90 via-primary-800/80 to-secondary-900/70 dark:from-slate-900/95 dark:via-slate-800/90 dark:to-primary-900/80"></div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-slide absolute inset-0 transition-opacity duration-1000">
+                        <img src="https://static.photos/students/1920x1080/43" alt="Étudiants en cours" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary-900/90 via-primary-800/80 to-secondary-900/70 dark:from-slate-900/95 dark:via-slate-800/90 dark:to-primary-900/80"></div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="carousel-slide absolute inset-0 transition-opacity duration-1000">
+                        <img src="https://static.photos/library/1920x1080/44" alt="Bibliothèque" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary-900/90 via-primary-800/80 to-secondary-900/70 dark:from-slate-900/95 dark:via-slate-800/90 dark:to-primary-900/80"></div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="carousel-slide absolute inset-0 transition-opacity duration-1000">
+                        <img src="https://static.photos/laboratory/1920x1080/45" alt="Laboratoire" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary-900/90 via-primary-800/80 to-secondary-900/70 dark:from-slate-900/95 dark:via-slate-800/90 dark:to-primary-900/80"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Navigation -->
+            <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 flex gap-3">
+                <button class="carousel-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all active" data-index="0"></button>
+                <button class="carousel-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all" data-index="1"></button>
+                <button class="carousel-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all" data-index="2"></button>
+                <button class="carousel-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all" data-index="3"></button>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <button id="prev-btn" class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white hover:bg-white/20 transition-all flex items-center justify-center">
+                <i data-feather="chevron-left" class="w-6 h-6"></i>
+            </button>
+            <button id="next-btn" class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white hover:bg-white/20 transition-all flex items-center justify-center">
+                <i data-feather="chevron-right" class="w-6 h-6"></i>
+            </button>
+
+            <!-- Animated Background Elements -->
+            <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+                <div class="absolute top-20 left-10 w-72 h-72 bg-secondary-500/20 rounded-full blur-3xl animate-pulse"></div>
+                <div class="absolute bottom-20 right-10 w-96 h-96 bg-primary-400/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
+            </div>
+
+            <!-- Hero Content -->
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="space-y-8 animate-fade-in-up">
+                   
+                    
+                    <!-- Main Title -->
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-display font-bold text-white leading-tight">
+                        Forgez votre <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary-300 to-secondary-400">avenir</span><br>
+                        au cœur du Sahel
+                    </h1>
+
+                    <!-- Subtitle -->
+                    <p class="max-w-2xl mx-auto text-lg sm:text-xl text-white/80 leading-relaxed">
+                        EduNexus Campus Niger vous ouvre les portes d'une formation d'exception. 
+                        Rejoignez une communauté passionnée et contribuez au développement du Niger et de l'Afrique.
+                    </p>
+                    
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
+                        <a href="#formations" class="group relative px-8 py-4 bg-white text-primary-700 font-semibold rounded-2xl shadow-2xl shadow-primary-900/20 hover:shadow-primary-900/40 transition-all duration-300 hover:-translate-y-1">
+                            <span class="flex items-center gap-2">
+                                Découvrir nos formations
+                                <i data-feather="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                            </span>
+                        </a>
+                        <a href="#contact" class="px-8 py-4 bg-white/10 backdrop-blur-md text-white font-semibold rounded-2xl border border-white/20 hover:bg-white/20 transition-all duration-300 hover:-translate-y-1">
+                            <span class="flex items-center gap-2">
+                                <i data-feather="play-circle" class="w-5 h-5"></i>
+                                Visite virtuelle
+                            </span>
+                        </a>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-12 max-w-4xl mx-auto">
+                        <div class="text-center">
+                            <div class="text-3xl sm:text-4xl font-bold text-white">5K+</div>
+                            <div class="text-sm text-white/60 mt-1">Étudiants</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl sm:text-4xl font-bold text-white">80+</div>
+                            <div class="text-sm text-white/60 mt-1">Programmes</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl sm:text-4xl font-bold text-white">95%</div>
+                            <div class="text-sm text-white/60 mt-1">Insertion pro</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl sm:text-4xl font-bold text-white">30+</div>
+                            <div class="text-sm text-white/60 mt-1">Partenariats</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+                <a href="#about" class="text-white/60 hover:text-white transition-colors">
+                    <i data-feather="chevron-down" class="w-8 h-8"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 bg-white dark:bg-slate-800 transition-colors duration-300">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <!-- Image Grid -->
+                    <div class="relative">
+                        <div class="grid grid-cols-2 gap-4">
+                            <img src="https://static.photos/students/400x500/101" alt="Étudiants en discussion" class="rounded-2xl shadow-lg w-full h-64 object-cover">
+                            <img src="https://static.photos/laboratory/400x500/102" alt="Laboratoire de recherche" class="rounded-2xl shadow-lg w-full h-64 object-cover mt-8">
+                            <img src="https://static.photos/library/400x500/103" alt="Bibliothèque universitaire" class="rounded-2xl shadow-lg w-full h-64 object-cover -mt-8">
+                            <img src="https://static.photos/graduation/400x500/104" alt="Cérémonie de remise des diplômes" class="rounded-2xl shadow-lg w-full h-64 object-cover">
+                        </div>
+                        <!-- Floating Card -->
+                        <div class="absolute -bottom-6 -right-6 bg-primary-600 dark:bg-primary-500 text-white p-6 rounded-2xl shadow-xl">
+                            <div class="text-4xl font-bold">15</div>
+                            <div class="text-sm opacity-90">ans d'excellence</div>
+                        </div>
+                    </div>
+
+                    <!-- Content -->
+                    <div class="space-y-6">
+                        <div class="inline-flex items-center gap-2 text-primary-600 dark:text-primary-400 font-semibold">
+                            <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                            À propos de nous
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-slate-900 dark:text-white">
+                            Une institution au service du <span class="text-primary-600 dark:text-primary-400">développement</span>
+                        </h2>
+                        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Fondée en 2009, EduNexus Campus Niger s'est imposée comme une référence dans l'enseignement supérieur nigérien. 
+                            Notre mission : former les leaders de demain en combinant excellence académique, innovation pédagogique 
+                            et ancrage local pour répondre aux défis du Sahel.
+                        </p>
+                        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Avec 2 campus à Niamey et plus de 30 partenariats africains et internationaux, nous offrons à nos étudiants 
+                            une expérience unique, enrichie par la diversité culturelle ouest-africaine et les opportunités de mobilité régionale.
+                        </p>
+                        
+                        <!-- Features -->
+                        <div class="grid sm:grid-cols-2 gap-4 pt-4">
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center flex-shrink-0">
+                                    <i data-feather="book-open" class="w-5 h-5 text-primary-600 dark:text-primary-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white">Pédagogie innovante</h4>
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">Méthodes actives et projet-based learning</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-secondary-100 dark:bg-secondary-900/30 flex items-center justify-center flex-shrink-0">
+                                    <i data-feather="globe" class="w-5 h-5 text-secondary-600 dark:text-secondary-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white">Ouverture régionale</h4>
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">Échanges CEDEAO et doubles diplômes</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center flex-shrink-0">
+                                    <i data-feather="briefcase" class="w-5 h-5 text-primary-600 dark:text-primary-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white">Entrepreneuriat</h4>
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">Incubateur et partenariats locaux</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-secondary-100 dark:bg-secondary-900/30 flex items-center justify-center flex-shrink-0">
+                                    <i data-feather="users" class="w-5 h-5 text-secondary-600 dark:text-secondary-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white">Accompagnement personnalisé</h4>
+                                    <p class="text-sm text-slate-500 dark:text-slate-400">Tuteurs et mentors dédiés</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programs Section -->
+        <section id="formations" class="py-24 bg-slate-50 dark:bg-slate-900 transition-colors duration-300">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <div class="inline-flex items-center gap-2 text-primary-600 dark:text-primary-400 font-semibold mb-4">
+                        <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                        Nos formations
+                        <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-slate-900 dark:text-white mb-6">
+                        Des parcours pour tous les <span class="text-secondary-600 dark:text-secondary-400">aspirations</span>
+                    </h2>
+                    <p class="text-lg text-slate-600 dark:text-slate-300">
+                        De la licence au master, en passant par les formations professionnelles, 
+                        découvrez nos programmes conçus pour répondre aux défis du Niger et de l'Afrique de demain.
+                    </p>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div class="flex flex-wrap justify-center gap-2 mb-12">
+                    <button class="filter-btn active px-6 py-3 rounded-full font-medium transition-all duration-300 bg-primary-600 text-white shadow-lg shadow-primary-600/25" data-filter="all">
+                        Tous les programmes
+                    </button>
+                    <button class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-primary-50 dark:hover:bg-slate-700" data-filter="licence">
+                        Licences
+                    </button>
+                    <button class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-primary-50 dark:hover:bg-slate-700" data-filter="master">
+                        Masters
+                    </button>
+                    <button class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-primary-50 dark:hover:bg-slate-700" data-filter="doctorat">
+                        Doctorats
+                    </button>
+                    <button class="filter-btn px-6 py-3 rounded-full font-medium transition-all duration-300 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-primary-50 dark:hover:bg-slate-700" data-filter="executive">
+                        Executive Education
+                    </button>
+                </div>
+
+                <!-- Programs Grid -->
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="programs-grid">
+                    <custom-program-card 
+                        title="Licence en Informatique & Digital"
+                        category="licence"
+                        duration="3 ans"
+                        level="Licence"
+                        image="https://static.photos/technology/640x360/201"
+                        description="Maîtrisez les fondamentaux de la programmation, des réseaux et du digital. Un programme adapté aux besoins des entreprises nigériennes et régionales."
+                        tags='["Python", "Réseaux", "Web"]'>
+                    </custom-program-card>
+
+                    <custom-program-card 
+                        title="Master Gestion & Finance"
+                        category="master"
+                        duration="2 ans"
+                        level="Master"
+                        image="https://static.photos/finance/640x360/202"
+                        description="Devenez expert en gestion financière adaptée au contexte ouest-africain. Banque, microfinance et finance islamique : maîtrisez les outils du développement."
+                        tags='["Finance", "Comptabilité", "Gestion"]'>
+                    </custom-program-card>
+
+                    <custom-program-card 
+                        title="Licence Médecine & Santé Publique"
+                        category="licence"
+                        duration="6 ans"
+                        level="Doctorat"
+                        image="https://static.photos/medical/640x360/203"
+                        description="Formez-vous aux métiers de la santé avec un ancrage fort sur les défis sanitaires du Sahel. Médecine, santé communautaire et épidémiologie."
+                        tags='["Médecine", "Santé", "Recherche"]'>
+                    </custom-program-card>
+
+                    <custom-program-card 
+                        title="Master Agrobusiness & Développement Durable"
+                        category="master"
+                        duration="2 ans"
+                        level="Master"
+                        image="https://static.photos/agriculture/640x360/204"
+                        description="Contribuez à la sécurité alimentaire du Sahel. Irrigation, transformation agroalimentaire et commerce régional : les clés du développement agricole."
+                        tags='["Agriculture", "Développement", "Gestion"]'>
+                    </custom-program-card>
+
+                    <custom-program-card 
+                        title="Licence Droit & Gouvernance"
+                        category="licence"
+                        duration="3 ans"
+                        level="Licence"
+                        image="https://static.photos/legal/640x360/205"
+                        description="Le droit au service du développement. Droit OHADA, gouvernance locale et droits humains : formez-vous aux enjeux juridiques de l'Afrique contemporaine."
+                        tags='["Droit", "OHADA", "Gouvernance"]'>
+                    </custom-program-card>
+
+                    <custom-program-card 
+                        title="Master Énergie & Mines"
+                        category="master"
+                        duration="2 ans"
+                        level="Master"
+                        image="https://static.photos/industry/640x360/206"
+                        description="Participez au développement des ressources naturelles du Niger. Géologie, exploitation minière responsable et énergies renouvelables."
+                        tags='["Mines", "Énergie", "Environnement"]'>
+                    </custom-program-card>
+                </div>
+
+                <!-- View All Button -->
+                <div class="text-center mt-12">
+                    <a href="#" class="inline-flex items-center gap-2 px-8 py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold rounded-2xl hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                        Voir tous les programmes
+                        <i data-feather="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Campus Section -->
+        <section id="campus" class="py-24 bg-white dark:bg-slate-800 transition-colors duration-300">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <!-- Content -->
+                    <div class="space-y-6 order-2 lg:order-1">
+                        <div class="inline-flex items-center gap-2 text-primary-600 dark:text-primary-400 font-semibold">
+                            <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                            Nos campus
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-slate-900 dark:text-white">
+                            Des environnements <span class="text-secondary-600 dark:text-secondary-400">inspirants</span>
+                        </h2>
+                        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Chaque campus EduNexus est conçu comme un écosystème d'apprentissage, 
+                            où architecture contemporaine, espaces collaboratifs et nature se rencontrent 
+                            pour stimuler créativité et épanouissement.
+                        </p>
+                        <!-- Campus List -->
+                        <div class="space-y-4 pt-4">
+                            <div class="campus-item group p-6 rounded-2xl bg-slate-50 dark:bg-slate-700/50 hover:bg-primary-50 dark:hover:bg-primary-900/20 transition-all duration-300 cursor-pointer" data-campus="niamey-centre">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center gap-4">
+                                        <div class="w-14 h-14 rounded-xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center">
+                                            <i data-feather="map-pin" class="w-6 h-6 text-primary-600 dark:text-primary-400"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-slate-900 dark:text-white text-lg">Campus Niamey Centre</h4>
+                                            <p class="text-slate-500 dark:text-slate-400">Quartier Plateau, cœur administratif</p>
+                                        </div>
+                                    </div>
+                                    <i data-feather="chevron-right" class="w-5 h-5 text-slate-400 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"></i>
+                                </div>
+                            </div>
+
+                            <div class="campus-item group p-6 rounded-2xl bg-slate-50 dark:bg-slate-700/50 hover:bg-primary-50 dark:hover:bg-primary-900/20 transition-all duration-300 cursor-pointer" data-campus="niamey-ouest">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center gap-4">
+                                        <div class="w-14 h-14 rounded-xl bg-secondary-100 dark:bg-secondary-900/30 flex items-center justify-center">
+                                            <i data-feather="map-pin" class="w-6 h-6 text-secondary-600 dark:text-secondary-400"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-semibold text-slate-900 dark:text-white text-lg">Campus Niamey Ouest</h4>
+                                            <p class="text-slate-500 dark:text-slate-400">Zone industrielle, pôle innovation</p>
+                                        </div>
+                                    </div>
+                                    <i data-feather="chevron-right" class="w-5 h-5 text-slate-400 group-hover:text-secondary-600 dark:group-hover:text-secondary-400 transition-colors"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Campus Image -->
+                    <div class="relative order-1 lg:order-2">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                            <img id="campus-image" src="https://static.photos/cityscape/800x600/301" alt="Campus" class="w-full h-[500px] object-cover transition-all duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-6 left-6 right-6">
+                                <div id="campus-info" class="text-white">
+                                    <h3 class="text-2xl font-bold mb-2">Campus Niamey Centre</h3>
+                                    <p class="text-white/80">8 000 m² d'excellence au cœur de la capitale nigérienne</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Decorative Elements -->
+                        <div class="absolute -top-4 -right-4 w-24 h-24 bg-secondary-500/20 rounded-full blur-2xl"></div>
+                        <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-primary-500/20 rounded-full blur-2xl"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

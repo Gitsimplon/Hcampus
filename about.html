@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - EduNexus Campus Niger</title>
+    <meta name="description" content="Découvrez l'histoire, la mission et les valeurs d'EduNexus Campus Niger, première université privée du Niger.">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd',
+                            400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8',
+                            800: '#1e40af', 900: '#1e3a8a',
+                        },
+                        secondary: {
+                            50: '#fdf4ff', 100: '#fae8ff', 200: '#f5d0fe', 300: '#f0abfc',
+                            400: '#e879f9', 500: '#d946ef', 600: '#c026d3', 700: '#a21caf',
+                            800: '#86198f', 900: '#701a75',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Playfair Display', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300">
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/team-card.js"></script>
+    <script src="components/value-card.js"></script>
+
+    <custom-navbar></custom-navbar>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative pt-32 pb-20 bg-gradient-to-br from-primary-900 via-primary-800 to-secondary-900 dark:from-slate-900 dark:via-slate-800 dark:to-primary-900">
+            <div class="absolute inset-0 overflow-hidden">
+                <div class="absolute top-20 left-10 w-72 h-72 bg-secondary-500/20 rounded-full blur-3xl"></div>
+                <div class="absolute bottom-20 right-10 w-96 h-96 bg-primary-400/20 rounded-full blur-3xl"></div>
+            </div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white/90 text-sm font-medium mb-6">
+                    <i data-feather="heart" class="w-4 h-4"></i>
+                    <span>Notre histoire</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
+                    Une vision pour l'<span class="text-secondary-300">Afrique</span>
+                </h1>
+                <p class="max-w-2xl mx-auto text-lg text-white/80">
+                    Depuis 2009, EduNexus Campus Niger œuvre pour transformer l'enseignement supérieur 
+                    au Sahel et former les leaders qui construiront l'avenir du continent.
+                </p>
+            </div>
+        </section>
+
+        <!-- Mission & Vision -->
+        <section class="py-24 bg-white dark:bg-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="space-y-6">
+                        <div class="inline-flex items-center gap-2 text-primary-600 dark:text-primary-400 font-semibold">
+                            <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                            Notre mission
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-display font-bold text-slate-900 dark:text-white">
+                            Former des acteurs du <span class="text-secondary-600 dark:text-secondary-400">changement</span>
+                        </h2>
+                        <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                            EduNexus Campus Niger a pour mission de fournir une formation d'excellence, 
+                            ancrée dans les réalités du Sahel et ouverte sur le monde. Nous formons des 
+                            professionnels compétents, éthiques et engagés dans le développement durable 
+                            de leurs communautés.
+                        </p>
+                        <div class="space-y-4 pt-4">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center flex-shrink-0">
+                                    <i data-feather="target" class="w-6 h-6 text-primary-600 dark:text-primary-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white mb-1">Excellence académique</h4>
+                                    <p class="text-slate-500 dark:text-slate-400">Des programmes rigoureux alignés sur les standards internationaux</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-secondary-100 dark:bg-secondary-900/30 flex items-center justify-center flex-shrink-0">
+                                    <i data-feather="globe" class="w-6 h-6 text-secondary-600 dark:text-secondary-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white mb-1">Ouverture régionale</h4>
+                                    <p class="text-slate-500 dark:text-slate-400">Intégration dans l'espace CEDEAO et partenariats africains</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center flex-shrink-0">
+                                    <i data-feather="zap" class="w-6 h-6 text-primary-600 dark:text-primary-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white mb-1">Innovation pédagogique</h4>
+                                    <p class="text-slate-500 dark:text-slate-400">Apprentissage par projet et technologies éducatives</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img src="https://static.photos/students/800x600/501" alt="Étudiants en classe" class="rounded-2xl shadow-2xl w-full">
+                        <div class="absolute -bottom-6 -left-6 bg-primary-600 dark:bg-primary-500 text-white p-6 rounded-2xl shadow-xl">
+                            <div class="text-4xl font-bold">15</div>
+                            <div class="text-sm opacity-90">ans d'excellence</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Valeurs -->
+        <section class="py-24 bg-slate-50 dark:bg-slate-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <div class="inline-flex items-center gap-2 text-primary-600 dark:text-primary-400 font-semibold mb-4">
+                        <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                        Nos valeurs
+                        <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-slate-900 dark:text-white mb-6">
+                        Les piliers de notre <span class="text-secondary-600 dark:text-secondary-400">identité</span>
+                    </h2>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <custom-value-card 
+                        icon="shield"
+                        title="Intégrité"
+                        description="Nous cultivons l'honnêteté intellectuelle et l'éthique dans tous nos actes académiques et administratifs.">
+                    </custom-value-card>
+                    <custom-value-card 
+                        icon="users"
+                        title="Communauté"
+                        description="Nous bâtissons une communauté inclusive où chaque membre contribue au succès collectif.">
+                    </custom-value-card>
+                    <custom-value-card 
+                        icon="trending-up"
+                        title="Excellence"
+                        description="Nous visons l'excellence dans l'enseignement, la recherche et le service à la société.">
+                    </custom-value-card>
+                    <custom-value-card 
+                        icon="sun"
+                        title="Innovation"
+                        description="Nous encourageons la créativité et l'esprit d'entreprise pour répondre aux défis du Sahel.">
+                    </custom-value-card>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chiffres clés -->
+        <section class="py-24 bg-primary-900 dark:bg-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="text-5xl font-bold text-white mb-2">5,000+</div>
+                        <div class="text-primary-200">Étudiants inscrits</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-5xl font-bold text-white mb-2">350+</div>
+                        <div class="text-primary-200">Enseignants-chercheurs</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-5xl font-bold text-white mb-2">80+</div>
+                        <div class="text-primary-200">Programmes de formation</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-5xl font-bold text-white mb-2">30+</div>
+                        <div class="text-primary-200">Partenariats internationaux</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Équipe -->
+        <section class="py-24 bg-white dark:bg-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <div class="inline-flex items-center gap-2 text-primary-600 dark:text-primary-400 font-semibold mb-4">
+                        <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                        Notre équipe
+                        <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-slate-900 dark:text-white mb-6">
+                        Les visages d'<span class="text-secondary-600 dark:text-secondary-400">EduNexus</span>
+                    </h2>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <custom-team-card 
+                        name="Dr. Amadou Issoufou"
+                        role="Président fondateur"
+                        image="https://static.photos/people/400x400/601"
+                        bio="Ancien ministre de l'Éducation, il a fondé EduNexus avec la vision de transformer l'enseignement supérieur au Niger.">
+                    </custom-team-card>
+                    <custom-team-card 
+                        name="Prof. Aïchatou Moussa"
+                        role="Directrice académique"
+                        image="https://static.photos/people/400x400/602"
+                        bio="Spécialiste en sciences de l'éducation, elle supervise la qualité et l'innovation pédagogique de nos programmes.">
+                    </custom-team-card>
+                    <custom-team-card 
+                        name="Dr. Ibrahim Dan Mallam"
+                        role="Directeur de la recherche"
+                        image="https://static.photos/people/400x400/603"
+                        bio="Chercheur en développement durable, il coordonne nos laboratoires et partenariats de recherche.">
+                    </custom-team-card>
+                    <custom-team-card 
+                        name="Mme. Fatima Alhassane"
+                        role="Directrice des relations internationales"
+                        image="https://static.photos/people/400x400/604"
+                        bio="Experte en coopération internationale, elle développe nos partenariats avec les institutions africaines et mondiales.">
+                    </custom-team-card>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline -->
+        <section class="py-24 bg-slate-50 dark:bg-slate-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <div class="inline-flex items-center gap-2 text-primary-600 dark:text-primary-400 font-semibold mb-4">
+                        <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                        Notre parcours
+                        <span class="w-12 h-0.5 bg-primary-600 dark:bg-primary-400"></span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-slate-900 dark:text-white mb-6">
+                        Une histoire de <span class="text-secondary-600 dark:text-secondary-400">croissance</span>
+                    </h2>
+                </div>
+                <div class="relative">
+                    <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-primary-200 dark:bg-slate-700"></div>
+                    <div class="space-y-12">
+                        <div class="relative flex items-center justify-between">
+                            <div class="w-5/12 text-right pr-8">
+                                <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-lg">
+                                    <div class="text-primary-600 dark:text-primary-400 font-bold text-xl mb-2">2009</div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Fondation</h4>
+                                    <p class="text-slate-600 dark:text-slate-300 text-sm">Création d'EduNexus avec 3 programmes et 150 étudiants.</p>
+                                </div>
+                            </div>
+                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary-600 rounded-full border-4 border-white dark:border-slate-900"></div>
+                            <div class="w-5/12"></div>
+                        </div>
+                        <div class="relative flex items-center justify-between">
+                            <div class="w-5/12"></div>
+                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-secondary-600 rounded-full border-4 border-white dark:border-slate-900"></div>
+                            <div class="w-5/12 pl-8">
+                                <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-lg">
+                                    <div class="text-secondary-600 dark:text-secondary-400 font-bold text-xl mb-2">2014</div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Expansion</h4>
+                                    <p class="text-slate-600 dark:text-slate-300 text-sm">Ouverture du second campus et lancement des programmes de master.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="relative flex items-center justify-between">
+                            <div class="w-5/12 text-right pr-8">
+                                <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-lg">
+                                    <div class="text-primary-600 dark:text-primary-400 font-bold text-xl mb-2">2018</div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Reconnaissance</h4>
+                                    <p class="text-slate-600 dark:text-slate-300 text-sm">Accréditation internationale et premier partenariat avec l'Université de Ouagadougou.</p>
+                                </div>
+                            </div>
+                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-primary-600 rounded-full border-4 border-white dark:border-slate-900"></div>
+                            <div class="w-5/12"></div>
+                        </div>
+                        <div class="relative flex items-center justify-between">
+                            <div class="w-5/12"></div>
+                            <div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-secondary-600 rounded-full border-4 border-white dark:border-slate-900"></div>
+                            <div class="w-5/12 pl-8">
+                                <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-lg">
+                                    <div class="text-secondary-600 dark:text-secondary-400 font-bold text-xl mb-2">2024</div>
+                                    <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Aujourd'hui</h4>
+                                    <p class="text-slate-600 dark:text-slate-300 text-sm">5 000 étudiants, 80 programmes, leader de l'enseignement privé au Niger.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

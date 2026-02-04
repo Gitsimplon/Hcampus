@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formations - EduNexus Campus Niger</title>
+    <meta name="description" content="Découvrez nos programmes de formation : licences, masters, doctorats et formations continues. EduNexus Campus Niger, excellence académique au Sahel.">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd',
+                            400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8',
+                            800: '#1e40af', 900: '#1e3a8a',
+                        },
+                        secondary: {
+                            50: '#fdf4ff', 100: '#fae8ff', 200: '#f5d0fe', 300: '#f0abfc',
+                            400: '#e879f9', 500: '#d946ef', 600: '#c026d3', 700: '#a21caf',
+                            800: '#86198f', 900: '#701a75',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Playfair Display', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-300">
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/program-card.js"></script>
+
+    <custom-navbar></custom-navbar>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative pt-32 pb-20 bg-gradient-to-br from-primary-900 via-primary-800 to-secondary-900 dark:from-slate-900 dark:via-slate-800 dark:to-primary-900">
+            <div class="absolute inset-0 overflow-hidden">
+                <div class="absolute top-20 left-10 w-72 h-72 bg-secondary-500/20 rounded-full blur-3xl"></div>
+                <div class="absolute bottom-20 right-10 w-96 h-96 bg-primary-400/20 rounded-full blur-3xl"></div>
+            </div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white/90 text-sm font-medium mb-6">
+                    <i data-feather="book-open" class="w-4 h-4"></i>
+                    <span>Catalogue complet</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
+                    Nos <span class="text-secondary-300">formations</span>
+                </h1>
+                <p class="max-w-2xl mx-auto text-lg text-white/80 mb-8">
+                    De la licence au doctorat, explorez nos programmes conçus pour répondre 
+                    aux défis du développement au Niger et en Afrique de l'Ouest.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#licences" class="px-6 py-3 bg-white/10 backdrop-blur-md text-white rounded-full border border-white/20 hover:bg-white/20 transition-all">
+                        Licences
+                    </a>
+                    <a href="#masters" class="px-6 py-3 bg-white/10 backdrop-blur-md text-white rounded-full border border-white/20 hover:bg-white/20 transition-all">
+                        Masters
+                    </a>
+                    <a href="#doctorats" class="px-6 py-3 bg-white/10 backdrop-blur-md text-white rounded-full border border-white/20 hover:bg-white/20 transition-all">
+                        Doctorats
+                    </a>
+                    <a href="#executive" class="px-6 py-3 bg-white/10 backdrop-blur-md text-white rounded-full border border-white/20 hover:bg-white/20 transition-all">
+                        Executive Education
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Licences -->
+        <section id="licences" class="py-24 bg-white dark:bg-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center gap-4 mb-12">
+                    <div class="w-14 h-14 rounded-2xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center">
+                        <i data-feather="award" class="w-7 h-7 text-primary-600 dark:text-primary-400"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-3xl sm:text-4xl font-display font-bold text-slate-900 dark:text-white">Licences</h2>
+                        <p class="text-slate-500 dark:text-slate-400">Programmes de 3 ans, accès direct après le baccalauréat</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <custom-program-card 
+                        title="Licence Informatique & Digital"
+                        category="licence"
+                        duration="3 ans"
+                        level="Licence"
+                        image="https://static.photos/technology/640x360/701"
+                        description="Développement web, programmation, réseaux et cybersécurité. Formation pratique avec des projets réels."
+                        tags='["Python", "JavaScript", "Réseaux", "Cloud"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Licence Gestion & Administration"
+                        category="licence"
+                        duration="3 ans"
+                        level="Licence"
+                        image="https://static.photos/office/640x360/702"
+                        description="Management, comptabilité, marketing et entrepreneuriat. Préparation aux métiers de l'entreprise."
+                        tags='["Management", "Comptabilité", "Marketing"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Licence Droit & Sciences Politiques"
+                        category="licence"
+                        duration="3 ans"
+                        level="Licence"
+                        image="https://static.photos/legal/640x360/703"
+                        description="Droit des affaires, droit OHADA, relations internationales et gouvernance."
+                        tags='["Droit OHADA", "Relations internationales", "Gouvernance"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Licence Médecine Générale"
+                        category="licence"
+                        duration="6 ans"
+                        level="Doctorat"
+                        image="https://static.photos/medical/640x360/704"
+                        description="Formation médicale complète avec stages hospitaliers et focus sur la santé publique."
+                        tags='["Médecine", "Santé publique", "Recherche"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Licence Sciences de l'Éducation"
+                        category="licence"
+                        duration="3 ans"
+                        level="Licence"
+                        image="https://static.photos/education/640x360/705"
+                        description="Pédagogie, psychologie de l'éducation et gestion des établissements scolaires."
+                        tags='["Pédagogie", "Psychologie", "Gestion"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Licence Sciences Agronomiques"
+                        category="licence"
+                        duration="3 ans"
+                        level="Licence"
+                        image="https://static.photos/agriculture/640x360/706"
+                        description="Production végétale, animale, gestion des ressources naturelles et développement rural."
+                        tags='["Agronomie", "Environnement", "Développement"]'>
+                    </custom-program-card>
+                </div>
+            </div>
+        </section>
+
+        <!-- Masters -->
+        <section id="masters" class="py-24 bg-slate-50 dark:bg-slate-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center gap-4 mb-12">
+                    <div class="w-14 h-14 rounded-2xl bg-secondary-100 dark:bg-secondary-900/30 flex items-center justify-center">
+                        <i data-feather="trending-up" class="w-7 h-7 text-secondary-600 dark:text-secondary-400"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-3xl sm:text-4xl font-display font-bold text-slate-900 dark:text-white">Masters</h2>
+                        <p class="text-slate-500 dark:text-slate-400">Programmes de 2 ans, spécialisation après la licence</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <custom-program-card 
+                        title="Master Finance & Banque"
+                        category="master"
+                        duration="2 ans"
+                        level="Master"
+                        image="https://static.photos/finance/640x360/801"
+                        description="Finance d'entreprise, banque, microfinance et finance islamique. Double diplôme possible."
+                        tags='["Finance", "Banque", "Microfinance"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Master Data Science & IA"
+                        category="master"
+                        duration="2 ans"
+                        level="Master"
+                        image="https://static.photos/technology/640x360/802"
+                        description="Big data, machine learning, intelligence artificielle et analytics pour l'Afrique."
+                        tags='["Data Science", "IA", "Python", "Big Data"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Master Agrobusiness"
+                        category="master"
+                        duration="2 ans"
+                        level="Master"
+                        image="https://static.photos/agriculture/640x360/803"
+                        description="Transformation agroalimentaire, commerce international et chaînes de valeur agricoles."
+                        tags='["Agrobusiness", "Commerce", "Logistique"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Master Énergie Renouvelable"
+                        category="master"
+                        duration="2 ans"
+                        level="Master"
+                        image="https://static.photos/industry/640x360/804"
+                        description="Solaire, éolien, hydroélectricité et gestion durable de l'énergie au Sahel."
+                        tags='["Énergie", "Environnement", "Gestion"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Master Santé Publique"
+                        category="master"
+                        duration="2 ans"
+                        level="Master"
+                        image="https://static.photos/medical/640x360/805"
+                        description="Épidémiologie, politiques de santé et gestion des systèmes de santé."
+                        tags='["Santé publique", "Épidémiologie", "Gestion"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Master Gouvernance & Développement"
+                        category="master"
+                        duration="2 ans"
+                        level="Master"
+                        image="https://static.photos/cityscape/640x360/806"
+                        description="Gouvernance locale, développement durable et politiques publiques."
+                        tags='["Gouvernance", "Développement", "Politiques"]'>
+                    </custom-program-card>
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctorats -->
+        <section id="doctorats" class="py-24 bg-white dark:bg-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center gap-4 mb-12">
+                    <div class="w-14 h-14 rounded-2xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center">
+                        <i data-feather="book" class="w-7 h-7 text-primary-600 dark:text-primary-400"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-3xl sm:text-4xl font-display font-bold text-slate-900 dark:text-white">Doctorats</h2>
+                        <p class="text-slate-500 dark:text-slate-400">Recherche doctorale de 3 ans, contribution au savoir</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <custom-program-card 
+                        title="Doctorat Sciences de Gestion"
+                        category="doctorat"
+                        duration="3 ans"
+                        level="Doctorat"
+                        image="https://static.photos/office/640x360/901"
+                        description="Recherche en management, finance et entrepreneuriat avec encadrement personnalisé."
+                        tags='["Recherche", "Management", "Finance"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Doctorat Sciences de l'Éducation"
+                        category="doctorat"
+                        duration="3 ans"
+                        level="Doctorat"
+                        image="https://static.photos/education/640x360/902"
+                        description="Recherche en didactique, politiques éducatives et développement des curricula."
+                        tags='["Recherche", "Éducation", "Didactique"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Doctorat Sciences de la Santé"
+                        category="doctorat"
+                        duration="3 ans"
+                        level="Doctorat"
+                        image="https://static.photos/medical/640x360/903"
+                        description="Recherche médicale et biomédicale avec accès aux laboratoires partenaires."
+                        tags='["Recherche", "Médecine", "Biologie"]'>
+                    </custom-program-card>
+                </div>
+            </div>
+        </section>
+
+        <!-- Executive Education -->
+        <section id="executive" class="py-24 bg-slate-50 dark:bg-slate-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center gap-4 mb-12">
+                    <div class="w-14 h-14 rounded-2xl bg-secondary-100 dark:bg-secondary-900/30 flex items-center justify-center">
+                        <i data-feather="briefcase" class="w-7 h-7 text-secondary-600 dark:text-secondary-400"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-3xl sm:text-4xl font-display font-bold text-slate-900 dark:text-white">Executive Education</h2>
+                        <p class="text-slate-500 dark:text-slate-400">Formations continues pour professionnels et cadres</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <custom-program-card 
+                        title="MBA Executive"
+                        category="executive"
+                        duration="18 mois"
+                        level="Executive"
+                        image="https://static.photos/workspace/640x360/1001"
+                        description="MBA pour cadres expérimentés, formation en alternance week-end."
+                        tags='["MBA", "Leadership", "Stratégie"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Certificat Digital Transformation"
+                        category="executive"
+                        duration="6 mois"
+                        level="Executive"
+                        image="https://static.photos/technology/640x360/1002"
+                        description="Transformation digitale des entreprises, innovation et nouveaux business models."
+                        tags='["Digital", "Innovation", "Transformation"]'>
+                    </custom-program-card>
+                    <custom-program-card 
+                        title="Certificat Leadership Féminin"
+                        category="executive"
+                        duration="4 mois"
+                        level="Executive"
+                        image="https://static.photos/people/640x360/1003"
+                        description="Développement du leadership au féminin, networking et mentorat."
+                        tags='["Leadership", "Diversité", "Management"]'>
+                    </custom-program-card>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admission CTA -->
+        <section class="py-24 bg-primary-900 dark:bg-slate-800">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-6">
+                    Prêt à rejoindre EduNexus ?
+                </h2>
+                <p class="text-lg text-primary-200 mb-8">
+                    Les inscriptions pour l'année académique 2024-2025 sont ouvertes. 
+                    Découvrez nos critères d'admission et candidature en ligne.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="admission.html" class="px-8 py-4 bg-white text-primary-700 font-semibold rounded-2xl hover:shadow-xl transition-all">
+                        Processus d'admission
+                    </a>
+                    <a href="contact.html" class="px-8 py-4 bg-white/10 text-white font-semibold rounded-2xl border border-white/20 hover:bg-white/20 transition-all">
+                        Contacter un conseiller
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
